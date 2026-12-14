@@ -40,6 +40,8 @@ services:
         target: FBPASSWORD_SAR
       - source: estados_apis_gmail
         target: GMAIL
+      - source: estados_apis_password_key   # nuevo
+        target: PASSWORD_KEY                # nuevo
     logging:
       driver: loki
       options:
@@ -93,3 +95,5 @@ secrets:
     external: true
   estados_apis_gmail:
     external: true
+  estados_apis_password_key:   # nuevo
+    external: true             # nuevo
